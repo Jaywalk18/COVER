@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code in your research, please cite the accompanying paper.
+title: "COVER: Coverage-Preserving Object-Centric World Models for Risk-Sensitive Planning"
+authors:
+  - family-names: Zhou
+    given-names: Tianjian
+  - family-names: Li
+    given-names: Yishan
+  - family-names: Jiang
+    given-names: Jie
+  - family-names: Zhao
+    given-names: Ruotong
+  - family-names: Wang
+    given-names: Dong
+  - family-names: Zhan
+    given-names: Lixin
+  - family-names: Zhao
+    given-names: Xinpeng
+  - family-names: Zhang
+    given-names: Yifei
+repository-code: https://github.com/Jaywalk18/COVER
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "COVER: Coverage-Preserving Object-Centric World Models for Risk-Sensitive Planning"
+  authors:
+    - family-names: Zhou
+      given-names: Tianjian
+    - family-names: Li
+      given-names: Yishan
+    - family-names: Jiang
+      given-names: Jie
+    - family-names: Zhao
+      given-names: Ruotong
+    - family-names: Wang
+      given-names: Dong
+    - family-names: Zhan
+      given-names: Lixin
+    - family-names: Zhao
+      given-names: Xinpeng
+    - family-names: Zhang
+      given-names: Yifei
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  conference:
+    name: AAAI Conference on Artificial Intelligence (AAAI-27)
+  year: 2027

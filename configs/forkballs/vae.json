@@ -1,0 +1,16 @@
+{
+  "epochs": 1000,
+  "bs": 256,
+  "dim": 384,
+  "layers": 6,
+  "heads": 8,
+  "lr": 0.0003,
+  "ctx": 16,
+  "beta": 1.0,
+  "warmup": 100,
+  "free_bits": 1.0,
+  "M": 64,
+  "monitor_action": 1.0,
+  "eval_every": 20,
+  "tf32": false
+}

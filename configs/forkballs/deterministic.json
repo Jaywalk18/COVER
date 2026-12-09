@@ -1,0 +1,10 @@
+{
+  "epochs": 70,
+  "bs": 256,
+  "dim": 384,
+  "layers": 6,
+  "heads": 8,
+  "lr": 0.0003,
+  "eval_every": 50,
+  "tf32": true
+}

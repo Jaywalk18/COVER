@@ -1,0 +1,14 @@
+{
+  "epochs": 1000,
+  "bs": 256,
+  "dim": 384,
+  "layers": 6,
+  "heads": 8,
+  "lr": 0.0003,
+  "Tdiff": 1000,
+  "gamma": 5.0,
+  "M": 128,
+  "monitor_action": 0.0,
+  "eval_every": 50,
+  "tf32": false
+}
